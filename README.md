@@ -3,7 +3,7 @@
 ## Project Overview
 This project predicts sales for Big Mart stores using historical data. It includes **data cleaning, exploratory data analysis (EDA), feature engineering**, and building a predictive model using **XGBoost**. The main goal is to provide **actionable insights** and accurate sales forecasts to help with inventory management, stocking decisions, and overall business planning.  
 
-Through this project, we explore patterns in store sales, identify factors affecting sales performance, and build a model capable of forecasting future sales.
+Through this project, i explore patterns in store sales, identify factors affecting sales performance, and build a model capable of forecasting future sales.
 
 ## Technologies Used
 - Python
