@@ -15,3 +15,11 @@ Through this project, i explore patterns in store sales, identify factors affect
 ## Results
 - XGBoost model achieves high accuracy in predicting sales.  
 - Visualizations provide insights into store performance, product trends, and sales patterns.  
+## Related Project: BigMart Business Intelligence Dashboard
+
+This machine learning project is complemented by a Business Intelligence dashboard developed using Microsoft Power BI.
+
+The dashboard explores BigMart retail sales data, providing visual insights into sales performance across stores and product categories.
+
+**Power BI Dashboard Repository:**  
+https://github.com/ephrem123-star/ms_powerbi_dashboard
